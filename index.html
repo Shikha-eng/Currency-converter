@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuyNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="ChatGPT Image Dec 5, 2025, 04_14_42 PM.png" alt="">
+        </div>
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+
+        </ul>
+    </nav>
+    <div class="container">
+        <h1>Choose Your Currency to Convert</h1>
+        <form action="/action.php" method="get">
+            <label for="quantity">Choose a Quantity:</label>
+            <input type="number" name="quantity" min="1" max="10">
+            <label for="currency">Choose Your Currency:</label>
+            <select name="currency" id="">
+                <option value="INR">INR</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="JPY">JPY</option>
+                <option value="AUD">AUD</option>
+                <option value="CAD">CAD</option>
+                <option value="CHF">CHF</option>
+                <option value="CNY">CNY</option>
+                <option value="NZD">NZD</option>
+            </select>
+
+            <button class="btn" type="submit">Get Exchange Rate</button>
+        </form>
+        <div class="output">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Currency</th>
+                        <th>Code</th>
+                        <th>Exchange Rate</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    <tr>
+                        <td>data1</td>
+                        <td>INR</td>
+                        <td id="inr-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>USD</td>
+                        <td id="usd-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>EUR</td>
+                        <td id="eur-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>GBP</td>
+                        <td id="gbp-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>JPY</td>
+                        <td id="jpy-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>AUD</td>
+                        <td id="aud-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>CAD</td>
+                        <td id="cad-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>CHF</td>
+                        <td id="chf-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>CNY</td>
+                        <td id="cny-rate">-</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>NZD</td>
+                        <td id="nzd-rate">-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <section id="blogs">
+            <div class="blogs-heading">
+                <h3>Our Blogs</h3>
+            </div>
+            <div class="blog-container">
+                <div class="blog-box">
+                    <div class="blog-img">
+                        <img src="Gemini_Generated_Image_c63z8nc63z8nc63z.png" alt="">
+                    </div>
+                    <div class="blog-text">
+                        <span>9 Dec 2026</span>
+                        <a href="blog/blog1.html">Why Does INR Keep Falling Against USD?</a>
+                        <p>The Indian Rupee keeps weakening against the US Dollar due to rising oil imports, global
+                            investment shifts, and high demand for dollars.
+                            This article explains the economic forces behind currency depreciation in simple terms.
+                            Understand what it means for prices, travel, and investments.</p>
+                        <a href="blog/blog1.html" class="read-more">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-box">
+                    <div class="blog-img">
+                        <img src="Gemini_Generated_Image_qff37vqff37vqff3.png" alt="">
+                    </div>
+                    <div class="blog-text">
+                        <span>10 Dec 2026</span>
+                        <a href="blog/blog2.html">Top 10 Currencies in World</a>
+                        <p>Not all strong currencies are widely used — some simply hold higher value per unit.
+                            This article ranks the top 10 most powerful currencies and explains why they dominate global
+                            valuation.
+                            Discover how economic stability and resources shape currency strength.</p>
+                        <a href="blog/blog2.html" class="read-more">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-box">
+                    <div class="blog-img">
+                        <img src="Adobe Express - file.png" height="60px" width="50px" alt="Blog Image 3">
+                    </div>
+                    <div class="blog-text">
+                        <span>11 Dec 2026</span>
+                        <a href="blog/blog3.html">Is Falling Currency Good or Bad For Economy?</a>
+                        <p>A falling currency can boost exports and tourism but can also increase inflation and import
+                            costs.
+                            This article explores both the advantages and disadvantages of currency depreciation.
+                            Find out when it helps the economy — and when it becomes harmful.</p>
+                        <a href="blog/blog3.html" class="read-more">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <span class="final-note">
+        Made with ❤️ by <a href="https://website-black-one-46.vercel.app/">Shikha</a>
+    </span>
+
+    <footer>
+        Copyright © All Rights Reserved
+    </footer>
+
+    <script src="hello.js"></script>
+</body>
+
+</html>
